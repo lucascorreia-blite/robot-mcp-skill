@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "chatrobot": {
+      "command": "C:\\Users\\lucas\\Code\\ChatRobot\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "chatrobot.server"],
+      "cwd": "C:\\Users\\lucas\\Code\\ChatRobot"
+    }
+  }
+}
